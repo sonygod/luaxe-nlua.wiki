@@ -29,7 +29,7 @@ Lib
 
   NluaUnity  
 
-
+  https://github.com/Mervill/Unity3D-NLua
 
 
  
