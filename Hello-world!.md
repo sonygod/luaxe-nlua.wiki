@@ -1,24 +1,24 @@
-package ;
-import luaxe.Lua;
-import unityengine.*;
+`package ;`
+`import luaxe.Lua;`
+`import unityengine.*;`
 
-class Main 
-{
+`class Main `
+`{`
     
-    public function new() {
+    `public function new() {`
 
-    untyped __call__(SetMain, this);
-    }
-    @:keep    function Awake() {
+    `untyped __call__(SetMain, this);`
+    `}`
+    `@:keep    function Awake() {`
 
-        trace("Hello world" );
-    }
+        `trace("Hello world" );`
+    `}`
 
 
-  public static function main()
-    {
+  `public static function main()`
+    `{`
 
-    mMain = new Main();
+    `mMain = new Main();`
 
-    }
-}
+    `}`
+`}`
