@@ -10,6 +10,8 @@ Environment
 ===
   Haxe 3.1.3
 
+   (Lua5.2 is not requirements for unity version )
+
 Lib
 ===
  
