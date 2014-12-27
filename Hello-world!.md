@@ -1,9 +1,9 @@
-`package ;`
-`import luaxe.Lua;`
-`import unityengine.*;`
+  `package ;`
+  `import luaxe.Lua;`
+  `import unityengine.*;`
 
-`class Main `
-`{`
+  `class Main `
+ `{`
     
     `public function new() {`
 
@@ -15,10 +15,10 @@
     `}`
 
 
-  `public static function main()`
+   `public static function main()`
     `{`
 
     `mMain = new Main();`
 
     `}`
-`}`
+  `}`
