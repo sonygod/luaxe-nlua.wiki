@@ -1,11 +1,36 @@
  
  it's very easy use :
 
-   **current.SetTimeout(Function, time);**
 
-    **note**:current luaxe have a bug, instance Method alway compilie to static method.
+update:
 
-    so I have to fixed by hand in TypeCheck.hx
+  there no need to add extra method in TypeCheck.hx anymore,just add an extra class
+ 
+ same define  as 
+
+  LuaMonoBehavior.cs
+
+  
+	package unityHelper;
+	
+	import unityengine.*;
+	
+	/**
+	 * LuaMonoBehaviour
+	 * @author sonygod
+	 * 
+	 * same function as LuaMonoBehaviour.cs
+	 */
+	extern class   LuaMonoBehaviour extends MonoBehaviour 
+	{
+	
+		public function new():Void;
+		public function StopLuaCoroutine():Void;
+		public function LuaDestoryFunction():Void;
+		public function callLua(func:Dynamic):Void;
+		public function UnityCoroutine(ins:YieldInstruction , func:Dynamic ):Void;
+		
+	}
 
 here is example code.
 
@@ -21,7 +46,7 @@ here is example code.
 		public static var mMain:Main;
 	
 		
-		public var current:MonoBehaviour;
+		public var current:LuaMonoBehaviour;
 		public function new() {
 			
 			
@@ -30,7 +55,16 @@ here is example code.
 		@:keep	  function Awake() {
 			
 			
-		  current.SetTimeout(delay, 2);
+		 current.callLua(delay);
+	  
+	 current.SetTimeout(delay, 2);
+
+	 current.LuaDestoryFunction();
+	   
+	 current.StopLuaCoroutine();
+	 current.StopAllCoroutines();
+		
+	current.UnityCoroutine(new WaitForSeconds(2), delay);
 				
 		}
 		
@@ -50,29 +84,7 @@ here is example code.
 
 
 
- extra helper.hx
 
-	package unityHelper ;
-	
-	/**
-	 * TypeCheck
-	 * @author sonygod
-	 */
-	class TypeCheck 
-	{
-	
-		public static function isNull(target:Dynamic):Bool {
-			
-			return target.ToString() == "null";
-		}
-		
-		public static	function SetTimeout(target:Dynamic,func, sec:Float):Void {
-			untyped __lua__("target:UnityCoroutine(WaitForSeconds(sec), func)");
-		}
-	   
-		
-		
-	}
 
 
 and the LuaMono file add these two method **note:not static**
