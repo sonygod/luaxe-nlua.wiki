@@ -1,4 +1,3 @@
-
  
  it's very easy use :
 
@@ -74,3 +73,19 @@ here is example code.
 		
 		
 	}
+
+
+and the LuaMono file add these two method **note:not static**
+
+
+    public  void UnityCoroutine(YieldInstruction ins, LuaFunction func)
+        {
+          
+         StartCoroutine(doCoroutine(ins, func));
+        }
+
+        private  IEnumerator doCoroutine(YieldInstruction ins, LuaFunction func)
+        {
+            yield return ins;
+            func.Call();
+        }
