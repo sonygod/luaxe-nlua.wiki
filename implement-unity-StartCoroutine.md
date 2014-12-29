@@ -57,7 +57,7 @@ here is example code.
 			
 		 current.callLua(delay);
 	  
-	 current.SetTimeout(delay, 2);
+	// current.SetTimeout(delay, 2);
 
 	 current.LuaDestoryFunction();
 	   
