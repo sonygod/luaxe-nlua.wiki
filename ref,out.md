@@ -5,4 +5,4 @@
 	--calling int obj:RefMethod(int,ref int)
 	retVal,ref1=obj:RefMethod(inVal,ref)
 
-current can only use untyped __lua__("luacode");
+current can only use untyped __ lua __("luacode");
