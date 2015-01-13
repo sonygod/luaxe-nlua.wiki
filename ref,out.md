@@ -9,7 +9,8 @@ current can only use untyped __ lua __("luacode");
 
 
 haxe 
-       var dist : Float=0;
+
+         var dist : Float=0;
 	plane.Raycast (ray, dist);
 	return ray.GetPoint (dist);
 
