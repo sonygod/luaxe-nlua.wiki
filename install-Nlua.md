@@ -33,7 +33,7 @@ https://github.com/NLua/KopiLua
 
   you may get some errors,don't be nervous ,
 
-7:copy your dll down load from step 4  to your projects /bin/ (x86/x64) lua52.dll,
+7:copy your dll down load from step 4  to your projects /bin/Debug/ (x86/x64) lua52.dll,
 
  note: you mush copy the right platform  dll,
 
