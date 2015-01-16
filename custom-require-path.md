@@ -1,5 +1,4 @@
-
-	 c# code
+c# code
 ===
        
 			env = new Lua();
@@ -14,3 +13,5 @@
 	
 	        //Debug.Log(ss);
 	        env.DoString(ss);
+
+[http://stackoverflow.com/questions/5761229/is-there-a-better-way-to-require-file-from-relative-path-in-lua/5761649#5761649](http://stackoverflow.com/questions/5761229/is-there-a-better-way-to-require-file-from-relative-path-in-lua/5761649#5761649 "from")
